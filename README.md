@@ -1,6 +1,6 @@
 # SOCrates: A Coarse-to-Fine Framework for LLM-Assisted Alert Triage in Security Operations Centers
 
-This repository contains the artifacts for the paper *SOCrates: A Coarse-to-Fine Framework for LLM-Assisted Alert Triage in Security Operations Centers*.
+This repository contains the artifacts for the [paper](Coarse-to-Fine%20Framework%20for%20LLM-Assisted%20Alert%20Triage%20in%20Security%20Operations%20Centers.pdf) *SOCrates: A Coarse-to-Fine Framework for LLM-Assisted Alert Triage in Security Operations Centers*.
 
 ## Abstract
 
@@ -20,7 +20,7 @@ root.
 ```text
 SOCrates/
 ├── README.md                          # Project overview and usage instructions
-├── AI_Powered_SOC_Agents_...pdf       # Paper manuscript
+├── Coarse-to-Fine Framework...pdf     # Paper manuscript
 ├── data/
 │   ├── README.md                      # AIT-ADS download and preparation guide
 │   ├── ait_ads_labeling.py            # Standalone per-alert label alignment utility
